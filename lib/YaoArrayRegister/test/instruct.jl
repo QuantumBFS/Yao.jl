@@ -49,6 +49,21 @@ using YaoArrayRegister: linop2dense, general_controlled_gates, parametric_mat
     @test instruct!(copy(REGB), Diagonal([1.0, im]), (3,)).state ≈ instruct!(copy(REGB), Val(:S), (3,)).state
 end
 
+@testset "test general unitary on unsorted locations, D = $D" for D in (2, 3)
+    ST = randn(ComplexF64, D^4)
+    U1, U2, U3 = (randn(ComplexF64, D, D) for _ in 1:3)
+    U = kron(U3, U2, U1)   # U1 on the first location
+
+    # every ordering of three locations, including the two 3-cycles
+    for locs in [(1, 3, 4), (3, 1, 4), (1, 4, 3), (4, 3, 1), (3, 4, 1), (4, 1, 3)]
+        expected = copy(ST)
+        for (Ui, loc) in zip((U1, U2, U3), locs)
+            instruct!(Val(D), expected, Ui, (loc,))
+        end
+        @test instruct!(Val(D), copy(ST), U, locs) ≈ expected
+    end
+end
+
 @testset "test auto conversion" begin
     v = rand(ComplexF32, 1 << 8)
     if VERSION < v"1.6-"
