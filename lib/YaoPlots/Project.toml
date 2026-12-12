@@ -14,7 +14,7 @@ LinearAlgebra = "1"
 Luxor = "4"
 Test = "1"
 YaoArrayRegister = "0.9"
-YaoBlocks = "0.14.5"
+YaoBlocks = "0.14.4"
 julia = "1"
 
 [extras]
