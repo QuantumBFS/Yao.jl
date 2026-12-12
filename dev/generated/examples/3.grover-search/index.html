@@ -134,16 +134,41 @@ reg = zero_state(num_bit) |&gt; gen</code></pre><pre><code class="nohighlight hl
 for i = 1:num_grover_step(oracle, gen)
     grover_step!(reg, oracle, gen)
     println(&quot;step $(i-1), overlap = $(abs(reg&#39;*solution))&quot;)
-end</code></pre><pre><code class="nohighlight hljs">step 0, overlap = 0.18182042032334383
-step 1, overlap = 0.3000346930325659
-step 2, overlap = 0.41379669757318827
-step 3, overlap = 0.5214182993282008
-step 4, overlap = 0.6213024822095486
-step 5, overlap = 0.7119670470638796
-step 6, overlap = 0.792066606289377
-step 7, overlap = 0.8604125482816491
-step 8, overlap = 0.9159906754527121
-step 9, overlap = 0.9579762540893639
-step 10, overlap = 0.9857462527234278
-step 11, overlap = 0.9988885874065077
-</code></pre><hr/><p><em>This page was generated using <a href="https://github.com/fredrikekre/Literate.jl">Literate.jl</a>.</em></p></article><nav class="docs-footer"><a class="docs-footer-prevpage" href="../2.qft-phase-estimation/index.html">« Quantum Fourier Transformation and Phase Estimation</a><a class="docs-footer-nextpage" href="../4.shor-algorithm/index.html">Shor&#39;s Algorithm »</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Saturday 12 December 2026 08:21">Saturday 12 December 2026</span>. Using Julia version 1.13.5.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
+end</code></pre><pre><code class="nohighlight hljs">step 0, overlap = 0.06237318632272902
+step 1, overlap = 0.10383533431694124
+step 2, overlap = 0.14511773605676387
+step 3, overlap = 0.18614892880618558
+step 4, overlap = 0.22685788468959583
+step 5, overlap = 0.2671741336460246
+step 6, overlap = 0.30702788541776593
+step 7, overlap = 0.3463501503622143
+step 8, overlap = 0.3850728588777801
+step 9, overlap = 0.42312897923714926
+step 10, overlap = 0.46045263362391
+step 11, overlap = 0.49697921217167834
+step 12, overlap = 0.5326454848083133
+step 13, overlap = 0.5673897107116119
+step 14, overlap = 0.6011517451870065
+step 15, overlap = 0.6338731437822553
+step 16, overlap = 0.6654972634588916
+step 17, overlap = 0.6959693606453018
+step 18, overlap = 0.7252366860016901
+step 19, overlap = 0.7532485757328907
+step 20, overlap = 0.779956539290954
+step 21, overlap = 0.8053143433156901
+step 22, overlap = 0.829278091667861
+step 23, overlap = 0.85180630141648
+step 24, overlap = 0.8728599746486778
+step 25, overlap = 0.8924026659778287
+step 26, overlap = 0.9104005456330728
+step 27, overlap = 0.9268224580210245
+step 28, overlap = 0.9416399756582937
+step 29, overlap = 0.9548274483814543
+step 30, overlap = 0.9663620477492774
+step 31, overlap = 0.9762238065603684
+step 32, overlap = 0.984395653417792
+step 33, overlap = 0.990863442280861
+step 34, overlap = 0.9956159769529239
+step 35, overlap = 0.9986450304627701
+step 36, overlap = 0.9999453593060915
+</code></pre><hr/><p><em>This page was generated using <a href="https://github.com/fredrikekre/Literate.jl">Literate.jl</a>.</em></p></article><nav class="docs-footer"><a class="docs-footer-prevpage" href="../2.qft-phase-estimation/index.html">« Quantum Fourier Transformation and Phase Estimation</a><a class="docs-footer-nextpage" href="../4.shor-algorithm/index.html">Shor&#39;s Algorithm »</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Saturday 12 December 2026 08:47">Saturday 12 December 2026</span>. Using Julia version 1.13.5.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
